@@ -9,7 +9,11 @@ apply(plugin = "dagger.hilt.android.plugin")
 
 android {
     namespace = "com.jegly.www"
-    compileSdk = 37
+        compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         /*
