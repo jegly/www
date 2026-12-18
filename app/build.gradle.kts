@@ -105,6 +105,6 @@ dependencies {
     implementation("androidx.hilt:hilt-lifecycle-viewmodel-compose:1.4.0")
 
     // Compose image loader, for favicons. Routed through our hardened OkHttp (DoH, HTTPS, size caps).
-    implementation("io.coil-kt.coil3:coil-compose:3.6.3")
+    implementation("io.coil-kt.coil3:coil-compose:3.7.0")
     implementation("io.coil-kt.coil3:coil-network-okhttp:3.7.0")
 }
