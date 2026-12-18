@@ -9,7 +9,7 @@ apply(plugin = "dagger.hilt.android.plugin")
 
 android {
     namespace = "com.jegly.www"
-        compileSdk {
+    compileSdk {
         version = release(37) {
             minorApiLevel = 2
         }
@@ -105,6 +105,8 @@ dependencies {
     // Hilt
     implementation("com.google.dagger:hilt-android:2.61")
     "ksp"("com.google.dagger:hilt-compiler:2.61")
+    // Hilt 2.61 ships kotlin-metadata-jvm 2.4.x, which rejects Kotlin 2.5 metadata. Drop once Hilt catches up.
+    "ksp"("org.jetbrains.kotlin:kotlin-metadata-jvm:2.5.0")
     implementation("androidx.hilt:hilt-navigation-compose:1.4.0")
     implementation("androidx.hilt:hilt-lifecycle-viewmodel-compose:1.4.0")
 
